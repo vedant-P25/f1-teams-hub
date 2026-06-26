@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>McLaren - F1 HUB</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&amp;family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-background": "#e5e2e1",
+                      "surface-container": "#20201f",
+                      "on-surface": "#e5e2e1",
+                      "surface-container-lowest": "#0e0e0e",
+                      "on-secondary-fixed-variant": "#004e5f",
+                      "secondary-fixed-dim": "#3cd7ff",
+                      "error": "#ffb4ab",
+                      "surface-container-low": "#1b1b1b",
+                      "on-primary-container": "#fff2f0",
+                      "tertiary": "#c6c6c6",
+                      "on-error-container": "#ffdad6",
+                      "primary-fixed-dim": "#ffb4a8",
+                      "background": "#131313",
+                      "on-error": "#690005",
+                      "on-secondary-container": "#005669",
+                      "tertiary-container": "#6f7070",
+                      "surface-tint": "#ffb4a8",
+                      "on-tertiary": "#2f3131",
+                      "on-primary-fixed": "#410100",
+                      "on-tertiary-fixed": "#1a1c1c",
+                      "on-secondary": "#003642",
+                      "surface-dim": "#131313",
+                      "outline": "#af8781",
+                      "surface-container-high": "#2a2a2a",
+                      "inverse-surface": "#e5e2e1",
+                      "on-tertiary-container": "#f5f5f4",
+                      "tertiary-fixed-dim": "#c6c6c6",
+                      "surface-variant": "#353535",
+                      "surface": "#131313",
+                      "error-container": "#93000a",
+                      "primary-fixed": "#ffdad4",
+                      "tertiary-fixed": "#e3e2e2",
+                      "on-surface-variant": "#e9bcb5",
+                      "secondary-fixed": "#b4ebff",
+                      "on-primary-fixed-variant": "#930300",
+                      "on-tertiary-fixed-variant": "#464747",
+                      "outline-variant": "#5e3f3a",
+                      "surface-container-highest": "#353535",
+                      "on-secondary-fixed": "#001f27",
+                      "primary-container": "#e10600",
+                      "on-primary": "#680200",
+                      "surface-bright": "#393939",
+                      "primary": "#ffb4a8",
+                      "inverse-on-surface": "#313030",
+                      "secondary": "#a2e7ff",
+                      "inverse-primary": "#c00500",
+                      "secondary-container": "#00d2fd"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "unit": "4px",
+                      "margin-desktop": "64px",
+                      "margin-mobile": "16px",
+                      "gutter": "24px",
+                      "container-max": "1440px"
+              },
+              "fontFamily": {
+                      "display-lg": [
+                              "Bebas Neue"
+                      ],
+                      "body-lg": [
+                              "Inter"
+                      ],
+                      "label-caps": [
+                              "Inter"
+                      ],
+                      "headline-lg-mobile": [
+                              "Bebas Neue"
+                      ],
+                      "body-md": [
+                              "Inter"
+                      ],
+                      "mono-stats": [
+                              "Inter"
+                      ],
+                      "headline-lg": [
+                              "Bebas Neue"
+                      ],
+                      "display-sm": [
+                              "Bebas Neue"
+                      ]
+              },
+              "fontSize": {
+                      "display-lg": [
+                              "72px",
+                              {
+                                      "lineHeight": "72px",
+                                      "letterSpacing": "0.02em",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "28px",
+                                      "letterSpacing": "0",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "label-caps": [
+                              "12px",
+                              {
+                                      "lineHeight": "16px",
+                                      "letterSpacing": "0.1em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "headline-lg-mobile": [
+                              "24px",
+                              {
+                                      "lineHeight": "28px",
+                                      "letterSpacing": "0.04em",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "letterSpacing": "0",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "mono-stats": [
+                              "14px",
+                              {
+                                      "lineHeight": "20px",
+                                      "letterSpacing": "-0.01em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-lg": [
+                              "32px",
+                              {
+                                      "lineHeight": "36px",
+                                      "letterSpacing": "0.04em",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "display-sm": [
+                              "48px",
+                              {
+                                      "lineHeight": "48px",
+                                      "letterSpacing": "0.02em",
+                                      "fontWeight": "400"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+      </script>
+<style>
+        body {
+            background-color: #080808;
+            background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20"><path fill="%23ffffff" fill-opacity="0.05" d="M0 0h10v10H0zm10 10h10v10H10z"/></svg>');
+        }
+        .glass-card {
+            background-color: rgba(27, 27, 27, 0.6);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid transparent;
+            background-clip: padding-box;
+            position: relative;
+        }
+        .glass-card::before {
+            content: '';
+            position: absolute;
+            top: 0; right: 0; bottom: 0; left: 0;
+            z-index: -1;
+            margin: -1px;
+            border-radius: inherit;
+            background: linear-gradient(to bottom right, rgba(255,255,255,0.2), transparent);
+        }
+        .neon-hover:hover {
+            box-shadow: 0 0 15px rgba(225, 6, 0, 0.4);
+            border-color: rgba(225, 6, 0, 0.5);
+        }
+        .button-cut {
+            clip-path: polygon(0 0, calc(100% - 10px) 0, 100% 10px, 100% 100%, 0 100%);
+        }
+    </style>
+</head>
+<body class="text-on-background font-body-md antialiased overflow-x-hidden pt-24">
+<!-- Audio System -->
+<audio id="bg-audio" loop="" preload="auto">
+<source src="https://assets.mixkit.co/music/preview/mixkit-racing-the-clock-track-595.mp3" type="audio/mpeg"/>
+</audio>
+<div class="fixed bottom-8 right-8 z-[60]">
+<button class="glass-card w-12 h-12 flex items-center justify-center rounded-full text-primary hover:text-white transition-all duration-300 neon-hover active:scale-95 group overflow-hidden" id="audio-toggle">
+<span class="material-symbols-outlined transition-transform duration-300 group-hover:scale-110" id="audio-icon">volume_off</span>
+</button>
+</div>
+<script>
+    const audio = document.getElementById('bg-audio');
+    const audioToggle = document.getElementById('audio-toggle');
+    const audioIcon = document.getElementById('audio-icon');
+
+    // Volume configuration for this page
+    const PAGE_VOLUME = 0.15;
+
+    // Load state
+    let isMuted = localStorage.getItem('f1_hub_muted') === 'true';
+    const savedTime = sessionStorage.getItem('f1_hub_audio_time');
+
+    if (savedTime) {
+        audio.currentTime = parseFloat(savedTime);
+    }
+
+    const updateAudioState = () => {
+        if (isMuted) {
+            audio.pause();
+            audioIcon.textContent = 'volume_off';
+            localStorage.setItem('f1_hub_muted', 'true');
+        } else {
+            audio.volume = PAGE_VOLUME;
+            audio.play().catch(e => {
+                console.log("Autoplay prevented. User interaction required.");
+                isMuted = true;
+                audioIcon.textContent = 'volume_off';
+            });
+            audioIcon.textContent = 'volume_up';
+            localStorage.setItem('f1_hub_muted', 'false');
+        }
+    };
+
+    // Initial state
+    updateAudioState();
+
+    audioToggle.addEventListener('click', () => {
+        isMuted = !isMuted;
+        updateAudioState();
+    });
+
+    // Sync time
+    setInterval(() => {
+        if (!audio.paused) {
+            sessionStorage.setItem('f1_hub_audio_time', audio.currentTime);
+        }
+    }, 1000);
+
+    // Try play on first interaction if blocked by autoplay
+    const handleFirstInteraction = () => {
+        if (!isMuted && audio.paused) {
+            audio.play();
+        }
+        document.removeEventListener('click', handleFirstInteraction);
+    };
+    document.addEventListener('click', handleFirstInteraction);
+</script>
+<!-- TopNavBar -->
+<nav class="bg-surface/80 backdrop-blur-xl border-b border-white/20 fixed top-0 w-full z-50 transition-all duration-300 ease-out shadow-none">
+<div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop py-4 max-w-container-max mx-auto">
+<div class="font-display-sm text-display-sm text-primary uppercase tracking-tighter">
+                F1 HUB
+            </div>
+<div class="hidden md:flex gap-gutter items-center">
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors duration-300 hover:shadow-[0_0_15px_rgba(225,6,0,0.4)]" href="#">Home</a>
+<a class="font-body-md text-body-md text-primary border-b-2 border-primary pb-1 transition-colors duration-300 hover:shadow-[0_0_15px_rgba(225,6,0,0.4)]" href="#">Teams</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors duration-300 hover:shadow-[0_0_15px_rgba(225,6,0,0.4)]" href="#">Drivers</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors duration-300 hover:shadow-[0_0_15px_rgba(225,6,0,0.4)]" href="#">Constructors</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors duration-300 hover:shadow-[0_0_15px_rgba(225,6,0,0.4)]" href="#">History</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors duration-300 hover:shadow-[0_0_15px_rgba(225,6,0,0.4)]" href="#">Gallery</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">dark_mode</span>
+</button>
+<a class="hidden md:inline-flex bg-primary-container text-white px-6 py-2 button-cut font-label-caps text-label-caps uppercase tracking-widest hover:bg-inverse-primary transition-colors" href="#">Contact</a>
+</div>
+</div>
+</nav>
+<main class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop space-y-24 pb-24">
+<!-- Hero Section -->
+<section class="relative w-full h-[614px] md:h-[716px] rounded-xl overflow-hidden glass-card mt-8">
+<div class="absolute inset-0 bg-cover bg-center opacity-60" data-alt="A high-end, dramatic wide shot of a papaya orange McLaren Formula 1 car speeding around a dimly lit, futuristic race track. High contrast, sharp details, carbon fiber textures, neon orange glow, cinematic lighting. Technical and aggressive aesthetic." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCMVkXDIJw3bk8Hv2dv5KL-7k6FrwhsPgtFQ2yPp1Pdg5ZmGYXNDx2F3JecTV1j5f5fORtrua3wiXJkKrDOONpxh2niNdwcV7CNRzmNpaltYODZkOdOCsLVMywh_FfjvrBpqHQyb07mF9TMcJ6n__jWTKUvzZ8hmS4PhCNM3ix4tSOYvlpiEATU3rlu-pVJddHK4n5U-_3GJZNtnrDGF5Y1LhRU1nVjlmj6WwtdqPfyU5MGQ2rhEG2BfWai3wNs_swK1b82riiUFqc')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-[#080808] to-transparent"></div>
+<div class="absolute bottom-8 left-8 right-8 md:bottom-16 md:left-16 flex flex-col md:flex-row items-end justify-between gap-8">
+<div>
+<h1 class="font-display-lg text-display-lg text-on-background uppercase tracking-tight">McLaren</h1>
+<p class="font-body-lg text-body-lg text-tertiary max-w-2xl mt-4">Woking, United Kingdom. Competing with relentless innovation and a legacy of racing excellence. The pursuit of the perfect lap continues.</p>
+</div>
+<div class="flex gap-4">
+<button class="bg-primary-container text-white px-8 py-3 button-cut font-label-caps text-label-caps uppercase tracking-widest hover:bg-inverse-primary transition-colors neon-hover">View Telemetry</button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest border-t border-white/10 w-full py-12 px-margin-mobile md:px-margin-desktop mt-24">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter max-w-container-max mx-auto items-center">
+<div class="font-display-sm text-display-sm text-primary">
+                F1 HUB
+            </div>
+<div class="text-center md:text-left text-on-surface-variant font-body-md text-body-md">
+                © 2024 FORMULA 1 TEAMS HUB. ALL RIGHTS RESERVED.
+            </div>
+<div class="flex justify-center md:justify-end gap-6">
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-opacity duration-200" href="#">Privacy Policy</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-opacity duration-200" href="#">Terms</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-opacity duration-200" href="#">Contact</a>
+</div>
+</div>
+</footer>
+</body></html>
